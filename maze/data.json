@@ -1,15 +1,1 @@
-order,region,item,qty,price
-A100,East,vada,3,25
-A101,South,tea,5,58
-A102,West,vada,4,25
-A103,South,idli,7,17
-A104,East,vada,9,25
-A105,West,dosa,2,63
-A106,South,dosa,8,63
-A107,North,samosa,9,83
-A108,East,idli,1,17
-A109,East,dosa,1,63
-A110,South,idli,9,17
-A111,East,vada,2,25
-A112,East,tea,3,58
-A113,South,samosa,6,83
+{"code": "tds-fbe7c67a17", "orders": 14, "revenue": 3141, "top_item": "samosa"}
